@@ -1,0 +1,66 @@
+/*
+ATM MACHINE
+*/
+#include <stdio.h>
+int main()
+{
+    int a, balance, choice, deposit, new_balance, withdraw;
+    balance = 10000;
+    printf(" Enter your 4-Digit PIN :");
+    scanf("%d", &a);
+    printf("1.Check balance\n");
+    printf("2.deposite money\n");
+    printf("3.withdraw\n");
+    printf("4.exit\n");
+
+    printf("enter you choice ");
+    scanf("%d", &choice);
+    switch (choice)
+
+    {
+    case 1:
+    {
+        printf("you selected check balance");
+        break;
+    }
+    case 2:
+    {
+        printf("you selected deposite money");
+        break;
+    }
+    case 3:
+    {
+        printf("you selected withdraw money");
+        break;
+    }
+    case 4:
+    {
+        printf("exit !");
+    }
+
+    default:
+        break;
+    }
+
+    if (choice == 1)
+
+    {
+        printf("%d", balance);
+    }
+    else if (choice == 2)
+
+    {
+        printf("how much money is deposited:");
+        scanf("%d", &deposit);
+        new_balance = balance + deposit;
+        printf("%d", new_balance);
+    }
+
+    else
+    {
+        printf("how much money you withdraw:");
+        scanf("%d", &withdraw);
+        new_balance = balance - withdraw;
+        printf("%d", new_balance);
+    }
+}
